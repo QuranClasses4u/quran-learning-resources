@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quran Learning Resources for Beginners</title>
+<meta name="description" content="A practical starting point for learners exploring Arabic letters, Quran reading practice, Tajweed and revision.">
+<style>
+:root{--bg:#f7f5ee;--ink:#1d3328;--muted:#5d6f66;--accent:#0f6b4c;--gold:#c9a24e;--card:#fff;--line:#e4e1d6}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--accent);color:#fff;padding:56px 20px 48px}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+header h1{font-family:Georgia,serif;font-size:clamp(28px,5vw,44px);margin:0 0 10px;line-height:1.2}
+header p{max-width:640px;margin:0;opacity:.92}
+main{padding:40px 0 60px}
+h2{font-family:Georgia,serif;font-size:26px;margin:44px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.tag{display:inline-block;font-size:12px;background:#eef5f0;color:var(--accent);border-radius:999px;padding:2px 10px;margin-bottom:8px;font-weight:600}
+.letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px;direction:rtl}
+.letters span{background:#fff;border:1px solid var(--line);border-radius:10px;text-align:center;font-size:30px;padding:8px 0;font-family:"Amiri","Scheherazade New","Traditional Arabic",serif}
+ul.check{list-style:none;padding:0;margin:0}
+ul.check li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;display:flex;gap:10px;align-items:flex-start}
+ul.check input{margin-top:6px;accent-color:var(--accent);width:18px;height:18px}
+.note{background:#fff8e6;border-left:4px solid var(--gold);padding:14px 16px;border-radius:8px;font-size:15px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Quran Learning Resources for Beginners</h1>
+    <p>A calm, practical starting point for anyone beginning to read the Quran — whether you are an adult starting from zero or a parent helping a child take the first steps.</p>
+  </div>
+</header>
+<main class="wrap">
+
+  <h2>Where to begin</h2>
+  <p>Most learners move through the same broad stages. You do not need to rush any of them; steady practice matters more than speed.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Stage 1</span><h3>Recognise the letters</h3><p>Learn the 28 Arabic letters, their names and how their shapes change at the start, middle and end of a word.</p></div>
+    <div class="card"><span class="tag">Stage 2</span><h3>Join and vowel</h3><p>Practise short vowels (fatha, kasra, damma), sukoon and shadda, then read short joined syllables.</p></div>
+    <div class="card"><span class="tag">Stage 3</span><h3>Read slowly from the Mushaf</h3><p>Start with short surahs. Read slowly and accurately before trying to read fluently.</p></div>
+    <div class="card"><span class="tag">Stage 4</span><h3>Learn Tajweed</h3><p>Study the rules of correct recitation with a teacher who can listen and correct your pronunciation.</p></div>
+  </div>
+
+  <h2>The Arabic alphabet at a glance</h2>
+  <p>Read these from right to left. Say each letter's name aloud as you point to it.</p>
+  <div class="letters" aria-label="Arabic alphabet">
+    <span>ا</span><span>ب</span><span>ت</span><span>ث</span><span>ج</span><span>ح</span><span>خ</span>
+    <span>د</span><span>ذ</span><span>ر</span><span>ز</span><span>س</span><span>ش</span><span>ص</span>
+    <span>ض</span><span>ط</span><span>ظ</span><span>ع</span><span>غ</span><span>ف</span><span>ق</span>
+    <span>ك</span><span>ل</span><span>م</span><span>ن</span><span>ه</span><span>و</span><span>ي</span>
+  </div>
+
+  <h2>Useful types of resources</h2>
+  <div class="grid">
+    <div class="card"><h3>A printed Qaida book</h3><p>Noorani Qaida (or a similar primer) builds reading skill step by step, from single letters to full words.</p></div>
+    <div class="card"><h3>A clear Mushaf</h3><p>Choose a print with a script style you are comfortable reading, ideally with colour-coded Tajweed marks.</p></div>
+    <div class="card"><h3>Audio from a trusted reciter</h3><p>Listening to a slow, clear recitation of the same passage you are practising trains your ear.</p></div>
+    <div class="card"><h3>A notebook</h3><p>Write down letters or words you keep getting wrong, so you can review them at the start of each session.</p></div>
+    <div class="card"><h3>A qualified teacher</h3><p>Pronunciation is hard to self-correct. Regular feedback from a teacher saves months of unlearning mistakes.</p></div>
+    <div class="card"><h3>A fixed time and place</h3><p>Ten focused minutes at the same time each day usually beat one long session a week.</p></div>
+  </div>
+
+  <h2>Beginner practice checklist</h2>
+  <p>Tick these off as you go. Your progress is saved only in this browser.</p>
+  <ul class="check" id="checklist">
+    <li><input type="checkbox" id="c1"><label for="c1">I can name all 28 letters in order.</label></li>
+    <li><input type="checkbox" id="c2"><label for="c2">I can recognise each letter in its beginning, middle and end forms.</label></li>
+    <li><input type="checkbox" id="c3"><label for="c3">I can read a letter with fatha, kasra and damma.</label></li>
+    <li><input type="checkbox" id="c4"><label for="c4">I understand sukoon and shadda and can read them correctly.</label></li>
+    <li><input type="checkbox" id="c5"><label for="c5">I can read the long vowels (alif, waw, ya) and hold them for the right length.</label></li>
+    <li><input type="checkbox" id="c6"><label for="c6">I can read Surah Al-Fatiha slowly from the Mushaf.</label></li>
+    <li><input type="checkbox" id="c7"><label for="c7">I have had my recitation checked by a teacher.</label></li>
+  </ul>
+
+  <h2>Learning with a teacher</h2>
+  <p class="note">Self-study is a good start, but recitation is learned by listening and being corrected. If you would like one-to-one guidance, online academies such as <a href="https://quranclasses4u.com/">Quran Classes 4 U</a> offer lessons for children and adults from Noorani Qaida through to Tajweed.</p>
+
+</main>
+<footer><div class="wrap">Quran Learning Resources for Beginners · An independent study guide.</div></footer>
+<script>
+(function(){
+  var boxes=document.querySelectorAll('#checklist input');
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem('qlr-check')||'{}')}catch(e){}
+  boxes.forEach(function(b){
+    b.checked=!!saved[b.id];
+    b.addEventListener('change',function(){
+      saved[b.id]=b.checked;
+      try{localStorage.setItem('qlr-check',JSON.stringify(saved))}catch(e){}
+    });
+  });
+})();
+</script>
+</body>
+</html>
